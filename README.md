@@ -26,7 +26,7 @@ Running a structured, multi-channel job search creates recurring operational bot
 **ATS CV & Job Application Hub** solves these issues at the root: personal data lives in a single master profile, each application stores only its lightweight **delta**, AI prompts are strictly **Zero-PII** with deterministic local signature hydration, and one-click profile modes (such as **IT Profile Mode**) dynamically sanitize the output PDF.
 
 <img width="1826" height="851" alt="image" src="https://github.com/user-attachments/assets/6450ff79-1d30-4fbc-82f6-09677f4501d0" />
-*Dashboard overview (interface localized in Italian for the domestic market).*
+**Dashboard overview (interface localized in Italian for the domestic market).**
 
 ## Operator Workflow
 
