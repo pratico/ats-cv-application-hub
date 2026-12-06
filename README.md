@@ -14,6 +14,8 @@ Instead of manually editing Word/PDF documents for every job post or losing trac
 
 **Target Audience:** Software engineers, independent consultants, career coaches, and HR/outplacement operators who need high-throughput, ATS-compliant resume tailoring with strict GDPR/privacy control.
 
+<img width="1826" height="851" alt="image" src="https://github.com/user-attachments/assets/6450ff79-1d30-4fbc-82f6-09677f4501d0" />
+
 ## The Problem Solved
 
 Running a structured, multi-channel job search creates recurring operational bottlenecks:
