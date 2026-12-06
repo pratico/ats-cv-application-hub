@@ -14,8 +14,6 @@ Instead of manually editing Word/PDF documents for every job post or losing trac
 
 **Target Audience:** Software engineers, independent consultants, career coaches, and HR/outplacement operators who need high-throughput, ATS-compliant resume tailoring with strict GDPR/privacy control.
 
-<img width="1826" height="851" alt="image" src="https://github.com/user-attachments/assets/6450ff79-1d30-4fbc-82f6-09677f4501d0" />
-
 ## The Problem Solved
 
 Running a structured, multi-channel job search creates recurring operational bottlenecks:
@@ -26,6 +24,9 @@ Running a structured, multi-channel job search creates recurring operational bot
 - **Role-mismatch clutter:** Mixing non-technical certifications, shift availability, or irrelevant licenses into a senior engineering resume triggers instant ATS/recruiter rejection.
 
 **ATS CV & Job Application Hub** solves these issues at the root: personal data lives in a single master profile, each application stores only its lightweight **delta**, AI prompts are strictly **Zero-PII** with deterministic local signature hydration, and one-click profile modes (such as **IT Profile Mode**) dynamically sanitize the output PDF.
+
+<img width="1826" height="851" alt="image" src="https://github.com/user-attachments/assets/6450ff79-1d30-4fbc-82f6-09677f4501d0" />
+*Dashboard overview (interface localized in Italian for the domestic market).*
 
 ## Operator Workflow
 
@@ -86,6 +87,8 @@ Gestire una ricerca di lavoro strutturata su più canali comporta attriti costan
 - **Rumore da profili misti:** lasciare certificazioni non tecniche, patenti o disponibilità a turni dentro un CV da sviluppatore penalizza immediatamente la selezione ATS.
 
 **ATS CV & Job Application Hub** risolve questi problemi alla radice: l'anagrafica è centralizzata, ogni candidatura salva solo il proprio **delta variabile**, i prompt AI sono rigorosamente **Zero-PII** con idratazione locale della firma e la modalità **Profilo IT** ripulisce automaticamente il PDF con un clic.
+
+<img width="1826" height="851" alt="image" src="https://github.com/user-attachments/assets/6450ff79-1d30-4fbc-82f6-09677f4501d0" />
 
 ## Come Funziona (Flusso Operativo Utente)
 
